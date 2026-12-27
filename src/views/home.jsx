@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import {
   FaArrowRotateLeft,
   FaBolt,
@@ -33,6 +34,13 @@ const featuredProjects = [
 const services = [
   {
     title: "Landing / sitio básico",
+    slug: "mantenimiento",
+    slug: "automatizacion",
+    slug: "app-movil",
+    slug: "sistema-web",
+    slug: "tienda-en-linea",
+    slug: "sitio-web",
+    slug: "landing",
     price: "$99–199",
     description: "Una presencia clara y rápida para presentar tu negocio.",
     icon: FaGlobe,
@@ -427,7 +435,7 @@ function Home() {
             {services.map((service) => {
               const Icon = service.icon;
               return (
-                <article className="service-card" key={service.title}>
+                <Link className="service-card" key={service.title} to={`/servicios/${service.slug}`} aria-label={`Ver ${service.title}`}>
                   <Icon aria-hidden="true" />
                   <h3>{service.title}</h3>
                   <p>{service.description}</p>
@@ -435,7 +443,7 @@ function Home() {
                     Rango: {service.price} USD
                     {service.suffix || ""}
                   </strong>
-                </article>
+                </Link>
               );
             })}
           </div>
