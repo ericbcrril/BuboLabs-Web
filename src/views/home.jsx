@@ -523,6 +523,32 @@ function Home() {
           </a>
         </section>
 
+        <section id="explora" className="section section-arena">
+          <div className="section-heading">
+            <span className="eyebrow eyebrow-dark">Explora BuboLabs</span>
+            <h2>Servicios, guías y un caso real.</h2>
+            <p>Precios desde, respuestas directas y el antes y después de un proyecto reciente.</p>
+          </div>
+          <div className="pain-grid">
+            <article className="pain-card">
+              <h3><a href="/servicios">Servicios y precios</a></h3>
+              <p>Qué incluye cada servicio, su proceso y preguntas frecuentes.</p>
+            </article>
+            <article className="pain-card">
+              <h3><a href="/guias">Guías para negocios</a></h3>
+              <p>Cuánto cuesta una web, landing vs sitio y cómo cotizar por WhatsApp.</p>
+            </article>
+            <article className="pain-card">
+              <h3><a href="/casos/turisticos-becerros">Caso Turísticos Becerros</a></h3>
+              <p>Cómo renovamos su sitio para cotizar viajes por WhatsApp.</p>
+            </article>
+            <article className="pain-card">
+              <h3><a href="/contacto">Contacto</a></h3>
+              <p>WhatsApp, correo y redes para contarnos tu proyecto.</p>
+            </article>
+          </div>
+        </section>
+
         <section id="faq" className="section section-arena">
           <div className="section-heading">
             <span className="eyebrow eyebrow-dark">FAQ</span>

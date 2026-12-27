@@ -64,14 +64,6 @@ function Footer() {
           <a href="#process">Proceso</a>
           <a href="#testimonials">Testimonios</a>
           <a href="#faq">Preguntas frecuentes</a>
-          <a href="/guias">Guías</a>
-          <a href="/servicios">Servicios</a>
-          <a href="/casos/turisticos-becerros">Caso Turísticos Becerros</a>
-          <a href="/privacidad">Privacidad</a>
-          <a href="/cookies">Cookies</a>
-          <a href="/terminos">Términos</a>
-          <a href="/contacto">Contacto</a>
-          <a href="mailto:contacto@bubolabs.dev">contacto@bubolabs.dev</a>
         </nav>
         <div className="footer-contact">
           <strong>Contacto</strong>
@@ -96,7 +88,11 @@ function Footer() {
       </div>
       <div className="footer-bottom">
         <span>&copy; {new Date().getFullYear()} BuboLabs.</span>
-        <span>Software simple para negocios reales.</span>
+        <nav className="footer-legal" aria-label="Enlaces legales">
+          <a href="/privacidad">Privacidad</a>
+          <a href="/cookies">Cookies</a>
+          <a href="/terminos">Términos</a>
+        </nav>
       </div>
     </footer>
   );
