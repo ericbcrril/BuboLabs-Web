@@ -58,34 +58,74 @@
         "url": "https://intext-estudio.netlify.app",
         "image": "intext-estudio.webp"
     },
-    "landing-page": {
-        "name": "Single WebPage (demo)",
-        "description": "Landing Page para una empresa de servicios.",
+    "demo-cocina-rosa": {
+        "name": "La Cocina de Rosa (demo)",
+        "description": "Sitio web para negocio local, desde $249 USD.",
         "type": [
-            "landing-page",
+            "web-site",
             "demo"
         ],
-        "url": "https://bsites-landingpage0.netlify.app",
-        "image": "bsitescomp-singlewebpage.png"
+        "url": "https://cocina-rosa.bubolabs.dev",
+        "image": "demo-cocina-rosa.svg"
     },
-    "landing-page-el-sabor": {
-        "name": "El Sabor (demo)",
-        "description": "Landing Page para establecimiento de comida mexicana.",
+    "demo-taller": {
+        "name": "Taller Hermanos Vega (demo)",
+        "description": "Landing page para negocio local, desde $99 USD.",
         "type": [
             "landing-page",
             "demo"
         ],
-        "url": "https://bsitescomp.com/portafolio/ElSabor",
-        "image": "bsitescomp-elsabor.webp"
+        "url": "https://taller.bubolabs.dev",
+        "image": "demo-taller.svg"
     },
-    "landing-page-clinica-medica": {
-        "name": "Clínica Médica (demo)",
-        "description": "Landing Page para consultorio médico.",
+    "demo-barberia": {
+        "name": "Barbería El Faro (demo)",
+        "description": "Sitio web de negocio con reservas, desde $249 USD.",
+        "type": [
+            "web-site",
+            "demo"
+        ],
+        "url": "https://barberia.bubolabs.dev",
+        "image": "demo-barberia.svg"
+    },
+    "demo-tienda": {
+        "name": "Dulce Horno (demo)",
+        "description": "Tienda en línea, desde $499 USD.",
+        "type": [
+            "web-site",
+            "demo"
+        ],
+        "url": "https://tienda.bubolabs.dev",
+        "image": "demo-tienda.svg"
+    },
+    "demo-landing": {
+        "name": "Estudio Nube Clara (demo)",
+        "description": "Landing page profesional, desde $99 USD.",
         "type": [
             "landing-page",
             "demo"
         ],
-        "url": "https://bsitescomp.com/portafolio/Clinica",
-        "image": "bsitescomp-clinica.webp"
+        "url": "https://landing.bubolabs.dev",
+        "image": "demo-landing.svg"
+    },
+    "demo-panel": {
+        "name": "Panel La Cocina de Rosa (demo)",
+        "description": "Sistema web a medida, desde $699 USD.",
+        "type": [
+            "web-site",
+            "demo"
+        ],
+        "url": "https://panel.bubolabs.dev",
+        "image": "demo-panel.svg"
+    },
+    "demo-sistema": {
+        "name": "Banco de pantallas (demo)",
+        "description": "Sistema web a medida, desde $699 USD.",
+        "type": [
+            "web-site",
+            "demo"
+        ],
+        "url": "https://sistema.bubolabs.dev",
+        "image": "demo-sistema.svg"
     }
 }
