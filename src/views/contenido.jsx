@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Helmet } from "react-helmet";
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../components/misc/navbar";
@@ -21,4 +22,25 @@ privacidad:['Privacidad','Tratamos los datos que nos compartes por WhatsApp, cor
 cookies:['Cookies','Usamos cookies técnicas necesarias para que el sitio funcione y, si se aprueba publicidad o medición, cookies de terceros para anuncios y estadísticas. Puedes bloquearlas o borrarlas desde tu navegador; algunas funciones pueden verse afectadas.'],
 terminos:['Términos','Los precios mostrados son rangos de entrada en USD y el costo final se acuerda por escrito según alcance. Los tiempos dependen de recibir contenido y aprobaciones. El cliente es responsable de tener derechos sobre textos, fotos y marcas que entregue.'],
 contacto:['Contacto y quiénes somos','BuboLabs desarrolla software web, móvil y de escritorio para pequeños negocios de Latinoamérica hispanohablante. Sitio: bubolabs.dev. Correo público: contacto@bubolabs.dev. WhatsApp: +52 33 3626 5402.']};
-export function Legal({tipo}){const [t,p]=legal[tipo];return <Shell><Seo title={t} desc={p.slice(0,150)} path={`/${tipo}`}/><h1>{t}</h1><p>{p}</p><p><Link to="/guias">Guías</Link> · <Link to="/servicios">Servicios</Link> · <Link to="/portafolio">Portafolio</Link></p></Shell>}
+
+export function Contacto(){
+ const [f,setF]=useState({nombre:'',negocio:'',servicio:'Sitio web de negocio',presupuesto:'$249–449 USD',mensaje:''});
+ const [error,setError]=useState('');
+ const set=(k,v)=>setF({...f,[k]:v});
+ const texto=()=>`Hola BuboLabs, soy ${f.nombre}. Mi negocio es ${f.negocio}. Me interesa: ${f.servicio}. Presupuesto orientativo: ${f.presupuesto}. ${f.mensaje}`;
+ const enviar=(e)=>{e.preventDefault(); if(f.nombre.trim().length<2||f.negocio.trim().length<2||f.mensaje.trim().length<10){setError('Completa nombre, negocio y un mensaje de al menos 10 caracteres.');return;} setError(''); window.open(`https://wa.me/523336265402?text=${encodeURIComponent(texto())}`,'_blank','noopener,noreferrer');};
+ return <Shell><Seo title="Contacto y quiénes somos" desc="Cuéntanos tu proyecto: BuboLabs desarrolla software web, móvil y de escritorio para pequeños negocios de Latinoamérica." path="/contacto"/>
+ <div className="contacto-hero"><img src="/images/contenido/explora-contacto.svg" alt=""/><div><h1>Contacto y quiénes somos</h1><p className="lead">BuboLabs desarrolla software web, móvil y de escritorio para pequeños negocios de Latinoamérica hispanohablante. Cuéntanos qué necesitas y te respondemos con siguiente paso claro.</p><p><strong>WhatsApp:</strong> +52 33 3626 5402 · <strong>Correo:</strong> contacto@bubolabs.dev · <strong>Sitio:</strong> bubolabs.dev</p></div></div>
+ <form className="contacto-form" onSubmit={enviar} noValidate>
+  <label>Tu nombre<input required value={f.nombre} onChange={e=>set('nombre',e.target.value)} placeholder="Ej. Ana López" autoComplete="name"/></label>
+  <label>Negocio<input required value={f.negocio} onChange={e=>set('negocio',e.target.value)} placeholder="Ej. Taller López" autoComplete="organization"/></label>
+  <label>Servicio<select value={f.servicio} onChange={e=>set('servicio',e.target.value)}>{servicios.map(s=><option key={s.slug}>{s.titulo}</option>)}<option>Otro / no sé todavía</option></select></label>
+  <label>Presupuesto orientativo<select value={f.presupuesto} onChange={e=>set('presupuesto',e.target.value)}><option>$99–199 USD</option><option>$249–449 USD</option><option>$499–899 USD</option><option>$899–1,999 USD</option><option>Más de $1,999 USD</option><option>Aún no lo sé</option></select></label>
+  <label className="full">Mensaje<textarea required rows="5" value={f.mensaje} onChange={e=>set('mensaje',e.target.value)} placeholder="Qué quieres lograr, para cuándo y cualquier detalle útil."/></label>
+  {error&&<p className="form-error full" role="alert">{error}</p>}
+  <button className="btn-whatsapp" type="submit">Enviar por WhatsApp</button>
+  <a className="btn-correo" href={`mailto:contacto@bubolabs.dev?subject=${encodeURIComponent('Proyecto para BuboLabs')}&body=${encodeURIComponent(texto())}`}>Enviar por correo</a>
+ </form></Shell>;
+}
+
+export function Legal({tipo}){if(tipo==='contacto')return <Contacto/>;const [t,p]=legal[tipo];return <Shell><Seo title={t} desc={p.slice(0,150)} path={`/${tipo}`}/><h1>{t}</h1><p>{p}</p><p><Link to="/guias">Guías</Link> · <Link to="/servicios">Servicios</Link> · <Link to="/portafolio">Portafolio</Link></p></Shell>}
