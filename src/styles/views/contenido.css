@@ -20,3 +20,5 @@
 .btn-correo{display:flex;align-items:center;justify-content:center;background:#F59E0B;color:#0B3B3E!important;border-radius:12px;padding:14px;font-weight:700;text-decoration:none}
 .form-error{color:#fecaca;margin:0}
 @media(max-width:700px){.contacto-hero,.contacto-form{grid-template-columns:1fr}}
+
+.redes{margin:8px 0 28px}.redes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.redes-grid a{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid #d8e2df;border-radius:14px;text-decoration:none;color:#0B3B3E;background:#fff}.redes-grid a:hover{border-color:#0F766E;transform:translateY(-2px)}.redes-grid a:focus-visible{outline:3px solid #F59E0B;outline-offset:2px}.redes-grid svg{font-size:24px;color:#0F766E}.redes-grid span{display:flex;flex-direction:column}.redes-grid small{color:#5b6b68}

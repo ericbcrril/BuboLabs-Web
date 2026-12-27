@@ -1213,3 +1213,7 @@ section[id] {
 .explora-card p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.6}
 @media(max-width:900px){.explora-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.explora-grid{grid-template-columns:1fr}}
+
+a.service-card{text-decoration:none;color:inherit;display:block;cursor:pointer}
+a.service-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,59,62,.16)}
+a.service-card:focus-visible{outline:3px solid #F59E0B;outline-offset:3px}

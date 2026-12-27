@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { FaInstagram, FaFacebookF, FaTiktok, FaYoutube, FaXTwitter, FaLinkedinIn } from "react-icons/fa6";
 import { Helmet } from "react-helmet";
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../components/misc/navbar";
@@ -9,6 +10,7 @@ import "../styles/views/contenido.css";
 const IMG={caso:"/images/proyects-previews/turisticosbecerros.svg",flota:"/images/proyects-previews/turisticosbecerros-flota.svg",destinos:"/images/proyects-previews/turisticosbecerros-destinos.svg"};
 const GUIA_IMG={'cuanto-cuesta-una-web':'/images/contenido/guia-costo.svg','landing-vs-sitio-web':'/images/contenido/guia-landing.svg','cotizar-por-whatsapp':'/images/contenido/guia-whatsapp.svg','errores-sin-web':'/images/contenido/guia-errores.svg'};
 const SERV_IMG={landing:'/images/contenido/serv-landing.svg','sitio-web':'/images/contenido/serv-sitio.svg','tienda-en-linea':'/images/contenido/serv-tienda.svg','sistema-web':'/images/contenido/serv-sistema.svg','app-movil':'/images/contenido/serv-app.svg',automatizacion:'/images/contenido/serv-auto.svg',mantenimiento:'/images/contenido/serv-mant.svg'};
+const REDES=[["Instagram","@bubolabs.dev","https://www.instagram.com/bubolabs.dev",FaInstagram],["Facebook","BuboLabs","https://www.facebook.com/BuboLabs",FaFacebookF],["TikTok","@bubolabs","https://www.tiktok.com/@bubolabs",FaTiktok],["YouTube","@BuboLabs","https://www.youtube.com/@BuboLabs",FaYoutube],["X","@bubolabsdev","https://x.com/bubolabsdev",FaXTwitter],["LinkedIn","BuboLabs","https://www.linkedin.com/company/bubolabs",FaLinkedinIn]];
 const WA="https://wa.me/523336265402";
 function Seo({title,desc,path,type="WebPage"}){return <Helmet><title>{title} | BuboLabs</title><meta name="description" content={desc}/><link rel="canonical" href={`https://bubolabs.dev${path}`}/><script type="application/ld+json">{JSON.stringify({"@context":"https://schema.org","@type":type,name:title,description:desc,url:`https://bubolabs.dev${path}`,publisher:{"@type":"Organization",name:"BuboLabs",url:"https://bubolabs.dev",email:"contacto@bubolabs.dev"}})}</script></Helmet>}
 function Shell({children}){return <><Navbar/><main className="contenido">{children}</main><Footer/></>}
@@ -31,6 +33,7 @@ export function Contacto(){
  const enviar=(e)=>{e.preventDefault(); if(f.nombre.trim().length<2||f.negocio.trim().length<2||f.mensaje.trim().length<10){setError('Completa nombre, negocio y un mensaje de al menos 10 caracteres.');return;} setError(''); window.open(`https://wa.me/523336265402?text=${encodeURIComponent(texto())}`,'_blank','noopener,noreferrer');};
  return <Shell><Seo title="Contacto y quiénes somos" desc="Cuéntanos tu proyecto: BuboLabs desarrolla software web, móvil y de escritorio para pequeños negocios de Latinoamérica." path="/contacto"/>
  <div className="contacto-hero"><img src="/images/contenido/explora-contacto.svg" alt=""/><div><h1>Contacto y quiénes somos</h1><p className="lead">BuboLabs desarrolla software web, móvil y de escritorio para pequeños negocios de Latinoamérica hispanohablante. Cuéntanos qué necesitas y te respondemos con siguiente paso claro.</p><p><strong>WhatsApp:</strong> +52 33 3626 5402 · <strong>Correo:</strong> contacto@bubolabs.dev · <strong>Sitio:</strong> bubolabs.dev</p></div></div>
+<section className="redes"><h2>Síguenos</h2><div className="redes-grid">{REDES.map(([n,u,url,Icon])=><a key={n} href={url} target="_blank" rel="noreferrer" aria-label={`BuboLabs en ${n}`}><Icon aria-hidden="true"/><span><strong>{n}</strong><small>{u}</small></span></a>)}</div></section>
  <form className="contacto-form" onSubmit={enviar} noValidate>
   <label>Tu nombre<input required value={f.nombre} onChange={e=>set('nombre',e.target.value)} placeholder="Ej. Ana López" autoComplete="name"/></label>
   <label>Negocio<input required value={f.negocio} onChange={e=>set('negocio',e.target.value)} placeholder="Ej. Taller López" autoComplete="organization"/></label>
