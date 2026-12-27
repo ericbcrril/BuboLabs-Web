@@ -4,7 +4,19 @@
 .contenido a{color:#0F766E;font-weight:600}
 .contenido .lead{font-size:1.15rem}
 .contenido .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:28px 0}
-.contenido .cards article{border:1px solid #d9e6e3;border-radius:16px;padding:20px;background:#fff}
+.contenido .cards{align-items:stretch}.contenido .cards article{display:flex;flex-direction:column;height:100%;border:1px solid #d9e6e3;border-radius:16px;padding:20px;background:#fff}.contenido .cards h2{margin-top:0}
 
 .hero-img{width:100%;max-height:380px;object-fit:cover;border-radius:16px;margin:18px 0}
 .card-img{width:100%;height:160px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+
+.contacto-hero{display:grid;grid-template-columns:280px 1fr;gap:24px;align-items:center;margin-bottom:28px}
+.contacto-hero img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px}
+.contacto-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#0B3B3E;padding:24px;border-radius:20px}
+.contacto-form label{display:flex;flex-direction:column;gap:6px;color:#F5F0E6;font-weight:600}
+.contacto-form .full{grid-column:1/-1}
+.contacto-form input,.contacto-form select,.contacto-form textarea{padding:12px;border:1px solid #2da49e;border-radius:12px;font:inherit;background:#fff;color:#123}
+.contacto-form input:focus,.contacto-form select:focus,.contacto-form textarea:focus{outline:3px solid #F59E0B}
+.btn-whatsapp{background:#128C4B;color:#fff;border:0;border-radius:12px;padding:14px;font-weight:700;cursor:pointer}
+.btn-correo{display:flex;align-items:center;justify-content:center;background:#F59E0B;color:#0B3B3E!important;border-radius:12px;padding:14px;font-weight:700;text-decoration:none}
+.form-error{color:#fecaca;margin:0}
+@media(max-width:700px){.contacto-hero,.contacto-form{grid-template-columns:1fr}}

@@ -529,20 +529,24 @@ function Home() {
             <h2>Servicios, guías y un caso real.</h2>
             <p>Precios desde, respuestas directas y el antes y después de un proyecto reciente.</p>
           </div>
-          <div className="pain-grid">
-            <article className="pain-card"><img src="/images/proyects-previews/bsitescomp-clinica.webp" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/><img src="/images/proyects-previews/turisticosbecerros.svg" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/><img src="/images/background/programming-background-with-html.webp" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/><img src="/images/proyects-previews/bsitescomp-singlewebpage.png" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/>
+          <div className="explora-grid">
+            <article className="explora-card">
+              <img src="/images/contenido/explora-servicios.svg" alt="" loading="lazy" />
               <h3><a href="/servicios">Servicios y precios</a></h3>
               <p>Qué incluye cada servicio, su proceso y preguntas frecuentes.</p>
             </article>
-            <article className="pain-card">
+            <article className="explora-card">
+              <img src="/images/contenido/explora-guias.svg" alt="" loading="lazy" />
               <h3><a href="/guias">Guías para negocios</a></h3>
               <p>Cuánto cuesta una web, landing vs sitio y cómo cotizar por WhatsApp.</p>
             </article>
-            <article className="pain-card">
+            <article className="explora-card">
+              <img src="/images/proyects-previews/turisticosbecerros.svg" alt="" loading="lazy" />
               <h3><a href="/casos/turisticos-becerros">Caso Turísticos Becerros</a></h3>
               <p>Cómo renovamos su sitio para cotizar viajes por WhatsApp.</p>
             </article>
-            <article className="pain-card">
+            <article className="explora-card">
+              <img src="/images/contenido/explora-contacto.svg" alt="" loading="lazy" />
               <h3><a href="/contacto">Contacto</a></h3>
               <p>WhatsApp, correo y redes para contarnos tu proyecto.</p>
             </article>
