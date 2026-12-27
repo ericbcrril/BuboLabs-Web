@@ -29,7 +29,7 @@ function Navbar() {
         transition={{ duration: 0.25, ease: "easeInOut" }}
       >
         <div className="navbar-content">
-          <a className="navbar-brand" href="#hero" aria-label="Ir al inicio">
+          <a className="navbar-brand" href="/" aria-label="Ir al inicio">
             <img
               src="/images/logos/bubolabs-logo-dark.webp"
               alt="BuboLabs"
@@ -37,10 +37,11 @@ function Navbar() {
             />
           </a>
           <nav className="nav-links" aria-label="Navegación principal">
-            <a href="#projects">Proyectos</a>
-            <a href="#services">Servicios</a>
-            <a href="#process">Proceso</a>
-            <a href="#faq">FAQ</a>
+            <a href="/#projects">Proyectos</a>
+            <a href="/servicios">Servicios</a>
+            <a href="/guias">Guías</a>
+            <a href="/casos/turisticos-becerros">Caso</a>
+            <a href="/contacto">Contacto</a>
           </nav>
           <a
             className="navbar-contact"
