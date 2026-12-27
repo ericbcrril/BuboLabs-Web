@@ -1,0 +1,30 @@
+export const guias=[
+{slug:'cuanto-cuesta-una-web',titulo:'¿Cuánto cuesta una página web para un negocio en México y Latinoamérica?',resumen:'Precios orientativos, qué incluye cada nivel y cómo evitar pagar de más o de menos.',secciones:[
+['La respuesta corta','En BuboLabs una landing o sitio básico parte de $99–199 USD, un sitio de negocio de $249–449 USD, una tienda en línea de $499–899 USD y un sistema web a medida de $699–1,499 USD. Son precios de entrada para pequeños negocios; el costo final depende del alcance acordado antes de empezar.'],
+['Qué hace variar el precio','Número de secciones, textos y fotos disponibles, catálogo o pagos, formularios, reservas, usuarios, integraciones y si el contenido ya está listo. Una página sencilla con información clara cuesta menos que una plataforma con cuentas y procesos internos.'],
+['Costos que no son el desarrollo','Dominio, hosting, correo profesional, pasarela de pagos y mantenimiento pueden ir por separado. Pregunta siempre qué está incluido, por cuánto tiempo y a nombre de quién quedan las cuentas.'],
+['Cómo comparar cotizaciones','Compara alcance, entregables, tiempos, soporte y propiedad de dominio y archivos, no solo el número final. Una cotización barata sin contenido ni contacto claro puede salir cara si no genera clientes.']]},
+{slug:'landing-vs-sitio-web',titulo:'Landing page o sitio web: ¿qué necesita tu negocio?',resumen:'Diferencias prácticas para elegir sin sobredimensionar el proyecto.',secciones:[
+['Qué es una landing','Una página enfocada en una acción: pedir cotización, reservar, descargar información o comprar un servicio concreto. Funciona bien para campañas y negocios que empiezan.'],
+['Qué es un sitio de negocio','Varias secciones para explicar servicios, confianza, ubicación, preguntas frecuentes y contacto. Es mejor cuando el cliente necesita comparar antes de escribir.'],
+['Regla práctica','Si ofreces una cosa y ya tienes tráfico de redes o anuncios, empieza con landing. Si ofreces varios servicios o quieres posicionar en Google por temas distintos, un sitio completo da más superficie útil.'],
+['Puedes crecer por etapas','Empezar pequeño no obliga a rehacer todo: una landing bien hecha puede convertirse en la página principal de un sitio mayor cuando el negocio lo pida.']]},
+{slug:'cotizar-por-whatsapp',titulo:'Cómo hacer que tu web cotice por WhatsApp sin fricción',resumen:'El formulario corto que convierte visitas en conversaciones útiles.',secciones:[
+['Pide solo lo necesario','Destino o servicio, fecha, cantidad de personas o alcance y nombre. Cada campo extra reduce respuestas; los detalles finos se aclaran en el chat.'],
+['Mensaje prellenado','El botón debe abrir WhatsApp con un mensaje ya escrito con esos datos. Así el cliente no empieza desde cero y tú recibes contexto desde el primer mensaje.'],
+['Respuesta rápida y clara','La web consigue la conversación; la venta depende de responder con precio orientativo, disponibilidad y siguiente paso. Deja horarios y tiempos de respuesta visibles.'],
+['Mide lo que importa','Cuenta clics a WhatsApp y conversaciones reales por página, no solo visitas. Una página con pocas visitas y muchas cotizaciones vale más que tráfico sin contacto.']]},
+{slug:'errores-sin-web',titulo:'Errores comunes de un negocio que solo vive en redes sociales',resumen:'Por qué depender solo de Instagram o Facebook deja clientes en el camino.',secciones:[
+['No apareces cuando te buscan','Las redes ayudan a descubrirte, pero quien busca en Google un servicio cercano necesita una página con información clara, ubicación y contacto.'],
+['La información se pierde','Precios, horarios y servicios quedan enterrados entre publicaciones. Una web ordena lo esencial en un enlace que puedes compartir siempre igual.'],
+['No controlas la plataforma','Cambios de algoritmo, bloqueos o pérdida de cuenta pueden cortar tu canal principal. Tu dominio y tu sitio son activos propios.'],
+['Cotizar cuesta más trabajo','Sin una página que explique y pregunte lo básico, cada conversación empieza desde cero y se repiten las mismas preguntas.']]}];
+export const servicios=[
+{slug:'landing',titulo:'Landing / sitio básico',precio:'$99–199 USD',desc:'Presencia clara y rápida para presentar tu negocio y recibir contactos.',incluye:['Página principal enfocada en una acción','Botón y formulario a WhatsApp','Diseño adaptable a celular','SEO básico y datos de contacto']},
+{slug:'sitio-web',titulo:'Sitio web de negocio',precio:'$249–449 USD',desc:'Secciones de servicios, confianza y contacto para crecer tu marca.',incluye:['Varias secciones y páginas de servicio','Portafolio o casos','Preguntas frecuentes','SEO local básico']},
+{slug:'tienda-en-linea',titulo:'Tienda en línea',precio:'$499–899 USD',desc:'Catálogo, carrito y pedidos para vender por internet.',incluye:['Catálogo y fichas de producto','Carrito y pedidos','Pagos según pasarela acordada','Panel básico de productos']},
+{slug:'sistema-web',titulo:'Sistema web a medida',precio:'$699–1,499 USD',desc:'Herramientas internas para ordenar operaciones y datos.',incluye:['Usuarios y roles','Procesos a tu medida','Reportes básicos','Acompañamiento en entrega']},
+{slug:'app-movil',titulo:'App móvil MVP',precio:'$899–1,999 USD',desc:'Primera versión móvil enfocada en resolver una necesidad concreta.',incluye:['Alcance MVP acordado','Pantallas esenciales','Publicación orientada','Soporte inicial']},
+{slug:'automatizacion',titulo:'Automatización / escritorio',precio:'$399–899 USD',desc:'Automatiza tareas repetidas o trabaja con una app de escritorio.',incluye:['Análisis del proceso','Automatización o app local','Pruebas con tu flujo real','Entrega documentada']},
+{slug:'mantenimiento',titulo:'Mantenimiento',precio:'$19–39 USD/mes',desc:'Actualizaciones, revisión y soporte continuo.',incluye:['Revisión periódica','Actualizaciones menores','Respaldo orientado','Soporte por mensaje']}];
+export const proceso=['Cuéntanos qué necesita tu negocio','Definimos alcance y cotización','Construimos y revisamos por etapas','Entregamos con 30 días de soporte'];

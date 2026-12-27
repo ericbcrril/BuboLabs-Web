@@ -18,6 +18,7 @@ const ElSabor = lazy(() => import("./portfolio/landing-page-restaurant"));
 const Index = lazy(() => import("./portfolio/landing-page-/index"));
 const Portfolio = lazy(() => import("./views/portfolio"));
 const Customers = lazy(() => import("./views/customers"));
+const {Guias,Guia,Servicios,Servicio,Caso,Legal}=require("./views/contenido");
 
 // Suscripciones
 const HOST01 = lazy(() => import("./views/suscripciones/HOST01"));
@@ -82,6 +83,15 @@ function AnimatedRoutes({ isMexico }) {
           }
         />
 
+        <Route path="/guias" element={<Guias/>}/>
+        <Route path="/guias/:slug" element={<Guia/>}/>
+        <Route path="/servicios" element={<Servicios/>}/>
+        <Route path="/servicios/:slug" element={<Servicio/>}/>
+        <Route path="/casos/turisticos-becerros" element={<Caso/>}/>
+        <Route path="/privacidad" element={<Legal tipo="privacidad"/>}/>
+        <Route path="/cookies" element={<Legal tipo="cookies"/>}/>
+        <Route path="/terminos" element={<Legal tipo="terminos"/>}/>
+        <Route path="/contacto" element={<Legal tipo="contacto"/>}/>
         {/* region Portafolio */}
 
         <Route
