@@ -530,7 +530,7 @@ function Home() {
             <p>Precios desde, respuestas directas y el antes y después de un proyecto reciente.</p>
           </div>
           <div className="pain-grid">
-            <article className="pain-card">
+            <article className="pain-card"><img src="/images/proyects-previews/bsitescomp-clinica.webp" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/><img src="/images/proyects-previews/turisticosbecerros.svg" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/><img src="/images/background/programming-background-with-html.webp" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/><img src="/images/proyects-previews/bsitescomp-singlewebpage.png" alt="" loading="lazy" style={{width:"100%",height:"150px",objectFit:"cover",borderRadius:"12px",marginBottom:"12px"}}/>
               <h3><a href="/servicios">Servicios y precios</a></h3>
               <p>Qué incluye cada servicio, su proceso y preguntas frecuentes.</p>
             </article>
