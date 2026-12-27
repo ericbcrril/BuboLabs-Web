@@ -1,0 +1,9 @@
+.contenido{max-width:920px;margin:0 auto;padding:120px 20px 64px;color:#123;line-height:1.65}
+.contenido h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;color:#0B3B3E}
+.contenido h2{color:#0B3B3E;margin-top:2rem}
+.contenido a{color:#0F766E;font-weight:600}
+.contenido .lead{font-size:1.15rem}
+.contenido .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:28px 0}
+.contenido .cards article{border:1px solid #d9e6e3;border-radius:16px;padding:20px;background:#fff}
+.ad-discreto{margin:36px auto;max-width:728px;text-align:center;color:#8a9a97;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.ad-discreto div{min-height:90px;border:1px dashed #d9e6e3;border-radius:12px;margin-top:6px}
